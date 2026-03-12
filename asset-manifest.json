@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Shopping-Gate/static/css/main.5e640eef.css",
+    "main.js": "/Shopping-Gate/static/js/main.4269a20e.js",
+    "static/js/787.4f24b9bb.chunk.js": "/Shopping-Gate/static/js/787.4f24b9bb.chunk.js",
+    "index.html": "/Shopping-Gate/index.html",
+    "main.5e640eef.css.map": "/Shopping-Gate/static/css/main.5e640eef.css.map",
+    "main.4269a20e.js.map": "/Shopping-Gate/static/js/main.4269a20e.js.map",
+    "787.4f24b9bb.chunk.js.map": "/Shopping-Gate/static/js/787.4f24b9bb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5e640eef.css",
+    "static/js/main.4269a20e.js"
+  ]
+}
